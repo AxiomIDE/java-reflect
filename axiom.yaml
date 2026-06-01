@@ -1,0 +1,10 @@
+name: axiom-official/java-reflect
+version: 0.1.0
+language: java
+nodes:
+    - name: Identity
+      input: ProbeMsg
+      output: ProbeMsg
+    - name: ReflectionProbe
+      input: ProbeMsg
+      output: ProbeMsg
